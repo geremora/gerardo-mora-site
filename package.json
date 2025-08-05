@@ -1,7 +1,31 @@
 {
-  "name": "gerardo-mora-site",
-  "version": "0.1.0",
-  "private": true,
+  "name": "personal-website",
+  "version": "1.0.0",
+  "description": "A modern, professional personal website showcasing software engineering expertise and services",
+  "author": {
+    "name": "Gerardo Mora",
+    "email": "gerardo@example.com",
+    "url": "https://www.linkedin.com/in/gerardojuliomora/"
+  },
+  "license": "MIT",
+  "homepage": "https://your-domain.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/geremora/personal-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/geremora/personal-website/issues"
+  },
+  "keywords": [
+    "personal-website",
+    "portfolio",
+    "nextjs",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "software-engineer",
+    "fractional-cto"
+  ],
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
@@ -9,19 +33,20 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "lucide-react": "^0.536.0",
+    "next": "15.4.5",
     "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "next": "15.4.5"
+    "react-dom": "19.1.0"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
     "eslint": "^9",
     "eslint-config-next": "15.4.5",
-    "@eslint/eslintrc": "^3"
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }
