@@ -1,13 +1,13 @@
 'use client';
 
-import { Github, Linkedin, Mail, Phone } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 
 export default function Footer() {
   return (
     <footer className="bg-slate-900 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="text-center">
-          <h3 className="text-2xl font-bold text-white mb-4">Let's Build Something Great</h3>
+          <h3 className="text-2xl font-bold text-white mb-4">Let&apos;s Build Something Great</h3>
           <p className="text-slate-300 mb-8 max-w-2xl mx-auto">
             Available for fractional CTO roles and senior engineering projects worldwide.
           </p>
